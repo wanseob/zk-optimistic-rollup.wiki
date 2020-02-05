@@ -12,7 +12,7 @@ zkopru.deposit(note, amount, key, pubKey[2]);
 #### What happens when the user deposit
 1. ZkOPRU contract transfers the given amount of assets from the user's account to itself.
 2. It verifies that the `note` is a valid hash of the given information.
-3. It merges the note to the latest item of the `MassDeposit[]`
+3. It merges the note to the last item of the `MassDeposit[]` list
 
 #### What is MassDeposit?
 
