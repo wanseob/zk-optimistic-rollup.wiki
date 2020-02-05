@@ -93,4 +93,5 @@ if there're
 - 100 Transfers
 - 10 Withdrawals
 - 10 Migrations
+
 = 58259 bytes = 932144 gas ~= 7767 calldata gas / tx
