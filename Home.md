@@ -4,7 +4,7 @@ Welcome to the zk-optimistic-rollup wiki!
 
 Deposits are merged into a `MassDeposit` and get included in a block at once.
 
-[see more](https://github.com/wilsonbeam/zk-optimistic-rollup/wiki/Merged-leaves-for-merkle-tree-roll-up-proof)
+[see more](https://github.com/wilsonbeam/zk-optimistic-rollup/wiki/MassDeposit)
 
 ## How to prove the roll-up result of massive items?
 
