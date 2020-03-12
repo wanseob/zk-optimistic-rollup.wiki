@@ -1,0 +1,267 @@
+<svg version="1.1" baseProfile="full" width="1619" height="1189" viewbox="0 0 1619 1189" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="font-weight:bold; font-size:12pt; font-family:'Calibri', Helvetica, sans-serif;;stroke-width:3;stroke-linejoin:round;stroke-linecap:round">
+  <title >nomnoml</title>
+  <desc >#.right: direction=right bold
+[Block |
+
+[Header |
+proposer
+parent block hash
+metadata
+fee |
+prev utxo tree root
+prev utxo tree index
+next utxo tree root
+next utxo tree index |
+prev nullifier tree root
+next nullifier tree root |
+prev withdrawal tree root
+prev withdrawal tree index
+next withdrawal tree root
+next withdrawal tree index |
+tx root
+deposit root
+migration root
+]
+[&lt;right&gt;Body |
+[&lt;right&gt; Txs\[\] |
+[Transaction |
+inflow: Inflow\[\]
+outflow: Outflow\[\]
+fee: uint
+swap: uint
+proof: SNARK
+memo: bytes |
+[&lt;right&gt; Inflow\[\]| 
+[inflow 1] &lt;:-- [Inflow]
+[inflow 2] &lt;:-- [Inflow]
+[Inflow | nullifier: bytes32; reference: bytes32]
+]
+[&lt;right&gt; Outflow\[\] |
+[Outflow 1] &lt;:-- [Outflow]
+[Outflow 2] &lt;:-- [Outflow]
+[Outflow 3] &lt;:-- [Outflow]
+[Outflow 2] &lt;:-- [Outflow]
+[Outflow |
+note: bytes32 |
+&lt;optional data&gt;
+to
+eth
+token
+amount
+nft
+fee
+]
+]
+[SNARK |
+&lt;public inputs&gt;
+inflow
+outflow
+fee
+swap |
+&lt;private inputs&gt;
+Details of spending notes
+EdDSA signature
+Inclusion proof data |
+&lt;SNARK proves&gt;
+* Nullifier validity
+* Zero sum
+* EdDSA
+* Inclusion proof
+]
+
+]
+[Transaction 1] &lt;:-- [Transaction]
+[Transaction 2] &lt;:-- [Transaction]
+[Transaction 3] &lt;:-- [Transaction]
+[Transaction 4] &lt;:-- [Transaction]
+[Transaction 5] &lt;:-- [Transaction]
+[Transaction N] &lt;:-- [Transaction]
+]
+[&lt;right&gt; Deposits\[\]|
+[MassDeposit |
+merged: bytes32
+fee: uint
+]
+[mass deposit 1] &lt;:-- [MassDeposit]
+[mass deposit 2] &lt;:-- [MassDeposit]
+[mass deposit N] &lt;:-- [MassDeposit]
+]
+[&lt;right&gt; Migrations\[\]|
+[mass migration 1] &lt;:-- [MassMigration]
+[mass migration 2] &lt;:-- [MassMigration]
+[mass migration N] &lt;:-- [MassMigration]
+[MassMigration |
+
+]
+]
+]
+]
+</desc>
+  <rect x="13.5" y="13.5" height="1163" width="1593" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="810" y="35" style="fill: #33322E;text-anchor: middle;">Block</text>
+  <path d="M13.5 44.5 L1606.5 44.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="26.5" y="427.5" height="366" width="263" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="158" y="449" style="fill: #33322E;text-anchor: middle;">Header</text>
+  <path d="M26.5 458.5 L289.5 458.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="34.5" y="480" style="fill: #33322E;font-weight:normal;">proposer</text>
+  <text x="34.5" y="495" style="fill: #33322E;font-weight:normal;">parent block hash</text>
+  <text x="34.5" y="510" style="fill: #33322E;font-weight:normal;">metadata</text>
+  <text x="34.5" y="525" style="fill: #33322E;font-weight:normal;">fee</text>
+  <path d="M26.5 534.5 L289.5 534.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="34.5" y="556" style="fill: #33322E;font-weight:normal;">prev utxo tree root</text>
+  <text x="34.5" y="571" style="fill: #33322E;font-weight:normal;">prev utxo tree index</text>
+  <text x="34.5" y="586" style="fill: #33322E;font-weight:normal;">next utxo tree root</text>
+  <text x="34.5" y="601" style="fill: #33322E;font-weight:normal;">next utxo tree index</text>
+  <path d="M26.5 610.5 L289.5 610.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="34.5" y="632" style="fill: #33322E;font-weight:normal;">prev nullifier tree root</text>
+  <text x="34.5" y="647" style="fill: #33322E;font-weight:normal;">next nullifier tree root</text>
+  <path d="M26.5 656.5 L289.5 656.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="34.5" y="678" style="fill: #33322E;font-weight:normal;">prev withdrawal tree root</text>
+  <text x="34.5" y="693" style="fill: #33322E;font-weight:normal;">prev withdrawal tree index</text>
+  <text x="34.5" y="708" style="fill: #33322E;font-weight:normal;">next withdrawal tree root</text>
+  <text x="34.5" y="723" style="fill: #33322E;font-weight:normal;">next withdrawal tree index</text>
+  <path d="M26.5 732.5 L289.5 732.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="34.5" y="754" style="fill: #33322E;font-weight:normal;">tx root</text>
+  <text x="34.5" y="769" style="fill: #33322E;font-weight:normal;">deposit root</text>
+  <text x="34.5" y="784" style="fill: #33322E;font-weight:normal;">migration root</text>
+  <rect x="329.5" y="57.5" height="1106" width="1264" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="961.5" y="79" style="fill: #33322E;text-anchor: middle;">Body</text>
+  <path d="M329.5 88.5 L1593.5 88.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="342.5" y="101.5" height="509" width="1238" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="961.5" y="123" style="fill: #33322E;text-anchor: middle;">Txs[]</text>
+  <path d="M342.5 132.5 L1580.5 132.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M495.5 194 L515.5 194 L535.5 200.6 L535.5 200.6 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M508.8 188.7 L508.8 194 L508.8 199.3 L495.5 194 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M495.5 265 L515.5 265 L535.5 269 L535.5 269 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M508.8 259.7 L508.8 265 L508.8 270.3 L495.5 265 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M495.5 336 L515.5 336 L535.5 337.3 L535.5 337.3 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M508.8 330.7 L508.8 336 L508.8 341.3 L495.5 336 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M495.5 407 L515.5 407 L535.5 405.7 L535.5 405.7 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M508.8 401.7 L508.8 407 L508.8 412.3 L495.5 407 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M495.5 478 L515.5 478 L535.5 474 L535.5 474 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M508.8 472.7 L508.8 478 L508.8 483.3 L495.5 478 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M495.5 549 L515.5 549 L535.5 542.4 L535.5 542.4 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M508.8 543.7 L508.8 549 L508.8 554.3 L495.5 549 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <rect x="535.5" y="145.5" height="452" width="1032" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1051.5" y="167" style="fill: #33322E;text-anchor: middle;">Transaction</text>
+  <path d="M535.5 176.5 L1567.5 176.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="543.5" y="198" style="fill: #33322E;font-weight:normal;">inflow: Inflow[]</text>
+  <text x="543.5" y="213" style="fill: #33322E;font-weight:normal;">outflow: Outflow[]</text>
+  <text x="543.5" y="228" style="fill: #33322E;font-weight:normal;">fee: uint</text>
+  <text x="543.5" y="243" style="fill: #33322E;font-weight:normal;">swap: uint</text>
+  <text x="543.5" y="258" style="fill: #33322E;font-weight:normal;">proof: SNARK</text>
+  <text x="543.5" y="273" style="fill: #33322E;font-weight:normal;">memo: bytes</text>
+  <path d="M535.5 282.5 L1567.5 282.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="548.5" y="295.5" height="289" width="254" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="675.5" y="317" style="fill: #33322E;text-anchor: middle;">SNARK</text>
+  <path d="M548.5 326.5 L802.5 326.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="556.5" y="348" style="fill: #33322E;font-weight:normal;">&lt;public inputs&gt;</text>
+  <text x="556.5" y="363" style="fill: #33322E;font-weight:normal;">inflow</text>
+  <text x="556.5" y="378" style="fill: #33322E;font-weight:normal;">outflow</text>
+  <text x="556.5" y="393" style="fill: #33322E;font-weight:normal;">fee</text>
+  <text x="556.5" y="408" style="fill: #33322E;font-weight:normal;">swap</text>
+  <path d="M548.5 417.5 L802.5 417.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="556.5" y="439" style="fill: #33322E;font-weight:normal;">&lt;private inputs&gt;</text>
+  <text x="556.5" y="454" style="fill: #33322E;font-weight:normal;">Details of spending notes</text>
+  <text x="556.5" y="469" style="fill: #33322E;font-weight:normal;">EdDSA signature</text>
+  <text x="556.5" y="484" style="fill: #33322E;font-weight:normal;">Inclusion proof data</text>
+  <path d="M548.5 493.5 L802.5 493.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="556.5" y="515" style="fill: #33322E;font-weight:normal;">&lt;SNARK proves&gt;</text>
+  <text x="556.5" y="530" style="fill: #33322E;font-weight:normal;">* Nullifier validity</text>
+  <text x="556.5" y="545" style="fill: #33322E;font-weight:normal;">* Zero sum</text>
+  <text x="556.5" y="560" style="fill: #33322E;font-weight:normal;">* EdDSA</text>
+  <text x="556.5" y="575" style="fill: #33322E;font-weight:normal;">* Inclusion proof</text>
+  <rect x="842.5" y="360.5" height="159" width="345" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1015" y="382" style="fill: #33322E;text-anchor: middle;">Inflow[]</text>
+  <path d="M842.5 391.5 L1187.5 391.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M947.5 420 L967.5 420 L987.5 426.3 L987.5 426.3 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M960.8 414.7 L960.8 420 L960.8 425.3 L947.5 420 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M947.5 491 L967.5 491 L987.5 484.7 L987.5 484.7 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M960.8 485.7 L960.8 491 L960.8 496.3 L947.5 491 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <rect x="987.5" y="417.5" height="77" width="187" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1081" y="439" style="fill: #33322E;text-anchor: middle;">Inflow</text>
+  <path d="M987.5 448.5 L1174.5 448.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="995.5" y="470" style="fill: #33322E;font-weight:normal;">nullifier: bytes32</text>
+  <text x="995.5" y="485" style="fill: #33322E;font-weight:normal;">reference: bytes32</text>
+  <rect x="855.5" y="404.5" height="31" width="92" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="901.5" y="426" style="fill: #33322E;text-anchor: middle;">inflow 1</text>
+  <rect x="855.5" y="475.5" height="31" width="92" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="901.5" y="497" style="fill: #33322E;text-anchor: middle;">inflow 2</text>
+  <rect x="1227.5" y="320.5" height="240" width="327" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1391" y="342" style="fill: #33322E;text-anchor: middle;">Outflow[]</text>
+  <path d="M1227.5 351.5 L1554.5 351.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M1342.5 385 L1362.5 385 L1382.5 399.3 L1382.5 399.3 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M1355.8 379.7 L1355.8 385 L1355.8 390.3 L1342.5 385 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M1342.5 456 L1362.5 456 L1382.5 456 L1382.5 456 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M1355.8 450.7 L1355.8 456 L1355.8 461.3 L1342.5 456 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M1342.5 527 L1362.5 527 L1382.5 512.7 L1382.5 512.7 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M1355.8 521.7 L1355.8 527 L1355.8 532.3 L1342.5 527 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <rect x="1382.5" y="364.5" height="183" width="159" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1462" y="386" style="fill: #33322E;text-anchor: middle;">Outflow</text>
+  <path d="M1382.5 395.5 L1541.5 395.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="1390.5" y="417" style="fill: #33322E;font-weight:normal;">note: bytes32</text>
+  <path d="M1382.5 426.5 L1541.5 426.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="1390.5" y="448" style="fill: #33322E;font-weight:normal;">&lt;optional data&gt;</text>
+  <text x="1390.5" y="463" style="fill: #33322E;font-weight:normal;">to</text>
+  <text x="1390.5" y="478" style="fill: #33322E;font-weight:normal;">eth</text>
+  <text x="1390.5" y="493" style="fill: #33322E;font-weight:normal;">token</text>
+  <text x="1390.5" y="508" style="fill: #33322E;font-weight:normal;">amount</text>
+  <text x="1390.5" y="523" style="fill: #33322E;font-weight:normal;">nft</text>
+  <text x="1390.5" y="538" style="fill: #33322E;font-weight:normal;">fee</text>
+  <rect x="1240.5" y="369.5" height="31" width="102" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1291.5" y="391" style="fill: #33322E;text-anchor: middle;">Outflow 1</text>
+  <rect x="1240.5" y="440.5" height="31" width="102" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1291.5" y="462" style="fill: #33322E;text-anchor: middle;">Outflow 2</text>
+  <rect x="1240.5" y="511.5" height="31" width="102" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1291.5" y="533" style="fill: #33322E;text-anchor: middle;">Outflow 3</text>
+  <rect x="355.5" y="178.5" height="31" width="140" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="425.5" y="200" style="fill: #33322E;text-anchor: middle;">Transaction 1</text>
+  <rect x="355.5" y="249.5" height="31" width="140" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="425.5" y="271" style="fill: #33322E;text-anchor: middle;">Transaction 2</text>
+  <rect x="355.5" y="320.5" height="31" width="140" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="425.5" y="342" style="fill: #33322E;text-anchor: middle;">Transaction 3</text>
+  <rect x="355.5" y="391.5" height="31" width="140" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="425.5" y="413" style="fill: #33322E;text-anchor: middle;">Transaction 4</text>
+  <rect x="355.5" y="462.5" height="31" width="140" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="425.5" y="484" style="fill: #33322E;text-anchor: middle;">Transaction 5</text>
+  <rect x="355.5" y="533.5" height="31" width="140" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="425.5" y="555" style="fill: #33322E;text-anchor: middle;">Transaction N</text>
+  <rect x="774.5" y="650.5" height="230" width="374" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="961.5" y="672" style="fill: #33322E;text-anchor: middle;">Deposits[]</text>
+  <path d="M774.5 681.5 L1148.5 681.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M936.5 710 L956.5 710 L1002 742.5 L1002 742.5 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M949.8 704.7 L949.8 710 L949.8 715.3 L936.5 710 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M936.5 781 L956.5 781 L976.5 781 L976.5 781 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M949.8 775.7 L949.8 781 L949.8 786.3 L936.5 781 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M936.5 852 L956.5 852 L1002 819.5 L1002 819.5 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M949.8 846.7 L949.8 852 L949.8 857.3 L936.5 852 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <rect x="976.5" y="742.5" height="77" width="159" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1056" y="764" style="fill: #33322E;text-anchor: middle;">MassDeposit</text>
+  <path d="M976.5 773.5 L1135.5 773.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="984.5" y="795" style="fill: #33322E;font-weight:normal;">merged: bytes32</text>
+  <text x="984.5" y="810" style="fill: #33322E;font-weight:normal;">fee: uint</text>
+  <rect x="787.5" y="694.5" height="31" width="149" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="862" y="716" style="fill: #33322E;text-anchor: middle;">mass deposit 1</text>
+  <rect x="787.5" y="765.5" height="31" width="149" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="862" y="787" style="fill: #33322E;text-anchor: middle;">mass deposit 2</text>
+  <rect x="787.5" y="836.5" height="31" width="149" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="862" y="858" style="fill: #33322E;text-anchor: middle;">mass deposit N</text>
+  <rect x="770.5" y="920.5" height="230" width="383" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="962" y="942" style="fill: #33322E;text-anchor: middle;">Migrations[]</text>
+  <path d="M770.5 951.5 L1153.5 951.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M951.5 980 L971.5 980 L1040 1031.5 L1040 1031.5 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M964.8 974.7 L964.8 980 L964.8 985.3 L951.5 980 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M951.5 1051 L971.5 1051 L991.5 1051 L991.5 1051 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M964.8 1045.7 L964.8 1051 L964.8 1056.3 L951.5 1051 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <path d="M951.5 1122 L971.5 1122 L1040 1070.5 L1040 1070.5 " style="stroke:#33322E;fill:none;stroke-dasharray:6 6;"></path>
+  <path d="M964.8 1116.7 L964.8 1122 L964.8 1127.3 L951.5 1122 Z" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <rect x="991.5" y="1031.5" height="39" width="149" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="1066" y="1053" style="fill: #33322E;text-anchor: middle;">MassMigration</text>
+  <path d="M991.5 1062.5 L1140.5 1062.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="783.5" y="964.5" height="31" width="168" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="867.5" y="986" style="fill: #33322E;text-anchor: middle;">mass migration 1</text>
+  <rect x="783.5" y="1035.5" height="31" width="168" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="867.5" y="1057" style="fill: #33322E;text-anchor: middle;">mass migration 2</text>
+  <rect x="783.5" y="1106.5" height="31" width="168" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="867.5" y="1128" style="fill: #33322E;text-anchor: middle;">mass migration N</text>
+</svg>

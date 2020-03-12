@@ -1,0 +1,126 @@
+<svg version="1.1" baseProfile="full" width="773.25" height="872" viewbox="0 0 773.25 872" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="font-weight:bold; font-size:12pt; font-family:'Calibri', Helvetica, sans-serif;;stroke-width:3;stroke-linejoin:round;stroke-linecap:round">
+  <title >nomnoml</title>
+  <desc >#.right: direction=right bold
+[User wallet |
+[IUserInteractable.sol] &lt;-&gt; [Light client]
+[Coordinator&apos;s User API] &lt;-&gt; [Light client]
+[Light client |
+[Web3]
+[&lt;database&gt; Database |
+[Recent chain]
+[Recent headers]
+[Merkle Trees]
+[My UTXOs]
+]
+[Synchronizer |
+validate(header)
+decryptMemo(tx)
+]
+[Synchronizer] -&gt; [Database]
+[Web3] - [&lt;label&gt; isValid(header)]
+[&lt;label&gt; isValid(header)] -&gt; [Synchronizer]
+[&lt;label&gt;syncNode()] -&gt; [Synchronizer]
+[Coordinator] - [syncNode()]
+[Coordinator] &lt;- [&lt;label&gt;send();migrate();mergeUTXOs();swap()]
+[send()] - [TxBuilder]
+[TxBuilder] - [Database]
+[TxBuilder]
+[Web3] &lt;- [&lt;label&gt;deposit/withdraw]
+[&lt;label&gt;deposit/withdraw] - [TxBuilder]
+]
+[User Interface |
+depositETH()
+depositERC20()
+depositERC721() |
+getL1Assets()
+getL2Assets()
+|
+mergeUTXOs()
+send()
+withdraw()
+migrate()
+swap()
+]
+[Light client] - [User Interface]
+]</desc>
+  <rect x="13.5" y="13.5" height="846" width="747.25" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="387.1" y="35" style="fill: #33322E;text-anchor: middle;">User wallet</text>
+  <path d="M13.5 44.5 L760.8 44.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M256.9 88.5 L256.9 108.5 L267.5 128.5 L267.5 128.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M256.6 119.2 L264.4 122.6 L266 114.2 L267.5 128.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M262.2 101.8 L256.9 95.2 L251.5 101.8 L256.9 88.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M517.4 88.5 L517.4 108.5 L506.7 128.5 L506.7 128.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M508.3 114.2 L509.9 122.6 L517.7 119.2 L506.7 128.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M522.7 101.8 L517.4 95.2 L512 101.8 L517.4 88.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M387.1 577.5 L387.1 597.5 L387.1 617.5 L387.1 617.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="307.5" y="617.5" height="229" width="159" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="387" y="639" style="fill: #33322E;text-anchor: middle;">User Interface</text>
+  <path d="M307.5 648.5 L466.5 648.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="315.5" y="670" style="fill: #33322E;font-weight:normal;">depositETH()</text>
+  <text x="315.5" y="685" style="fill: #33322E;font-weight:normal;">depositERC20()</text>
+  <text x="315.5" y="700" style="fill: #33322E;font-weight:normal;">depositERC721()</text>
+  <path d="M307.5 709.5 L466.5 709.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="315.5" y="731" style="fill: #33322E;font-weight:normal;">getL1Assets()</text>
+  <text x="315.5" y="746" style="fill: #33322E;font-weight:normal;">getL2Assets()</text>
+  <path d="M307.5 755.5 L466.5 755.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="315.5" y="777" style="fill: #33322E;font-weight:normal;">mergeUTXOs()</text>
+  <text x="315.5" y="792" style="fill: #33322E;font-weight:normal;">send()</text>
+  <text x="315.5" y="807" style="fill: #33322E;font-weight:normal;">withdraw()</text>
+  <text x="315.5" y="822" style="fill: #33322E;font-weight:normal;">migrate()</text>
+  <text x="315.5" y="837" style="fill: #33322E;font-weight:normal;">swap()</text>
+  <rect x="26.5" y="128.5" height="449" width="721.25" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="387.1" y="150" style="fill: #33322E;text-anchor: middle;">Light client</text>
+  <path d="M26.5 159.5 L747.8 159.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M310.5 436.5 L310.5 456.5 L337.8 476.5 L337.8 476.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M323.9 472.9 L332.5 472.6 L330.2 464.3 L337.8 476.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M191.3 198.3 L119 223.5 L119 266 L119 266 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M119 297 L119 339.5 L226.5 372.3 L226.5 372.3 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M212.2 373.5 L220.1 370.4 L215.3 363.3 L226.5 372.3 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M502 297 L502 339.5 L394.5 372.3 L394.5 372.3 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M405.7 363.3 L400.9 370.4 L408.8 373.5 L394.5 372.3 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M551.3 203.5 L502 223.5 L502 266 L502 266 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M624.5 203.5 L669.8 223.5 L669.8 243.5 L669.8 243.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M638.9 204 L630.6 206.2 L634.6 213.8 L624.5 203.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M669.8 319.5 L669.8 339.5 L544.8 382.5 L544.8 382.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M499.8 413.5 L499.8 456.5 L468 476.5 L468 476.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M250.3 198.3 L322.5 223.5 L322.5 266 L322.5 266 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M264.6 197.6 L256.5 200.5 L261.1 207.7 L250.3 198.3 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M322.5 297 L322.5 339.5 L452.8 382.5 L452.8 382.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="69.5" y="476.5" height="88" width="657" style="stroke:none; fill:#eee8d5;"></rect>
+  <path d="M69.5 472.5 L69.5 560.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M726.5 472.5 L726.5 560.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <ellipse cx="398" cy="472.5" rx="328.5" ry="6" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></ellipse>
+  <path d="M69.5 560.5A328.5 6 0 1 0 726.5 560.5" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <text x="398" y="498" style="fill: #33322E;text-anchor: middle;">Database</text>
+  <path d="M69.5 507.5 L726.5 507.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="82.5" y="520.5" height="31" width="130" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="147.5" y="542" style="fill: #33322E;text-anchor: middle;">Recent chain</text>
+  <rect x="252.5" y="520.5" height="31" width="149" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="327" y="542" style="fill: #33322E;text-anchor: middle;">Recent headers</text>
+  <rect x="441.5" y="520.5" height="31" width="135" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="509" y="542" style="fill: #33322E;text-anchor: middle;">Merkle Trees</text>
+  <rect x="616.5" y="520.5" height="31" width="97" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="665" y="542" style="fill: #33322E;text-anchor: middle;">My UTXOs</text>
+  <rect x="226.5" y="359.5" height="77" width="168" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="310.5" y="381" style="fill: #33322E;text-anchor: middle;">Synchronizer</text>
+  <path d="M226.5 390.5 L394.5 390.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="234.5" y="412" style="fill: #33322E;font-weight:normal;">validate(header)</text>
+  <text x="234.5" y="427" style="fill: #33322E;font-weight:normal;">decryptMemo(tx)</text>
+  <rect x="191.5" y="172.5" height="31" width="59" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="221" y="194" style="fill: #33322E;text-anchor: middle;">Web3</text>
+  <text x="47.5" y="288" style="fill: #33322E;font-weight:normal;">isValid(header)</text>
+  <text x="454.5" y="288" style="fill: #33322E;font-weight:normal;">syncNode()</text>
+  <rect x="529.5" y="172.5" height="31" width="121" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="590" y="194" style="fill: #33322E;text-anchor: middle;">Coordinator</text>
+  <text x="612.5" y="265" style="fill: #33322E;font-weight:normal;">send()</text>
+  <text x="612.5" y="280" style="fill: #33322E;font-weight:normal;">migrate()</text>
+  <text x="612.5" y="295" style="fill: #33322E;font-weight:normal;">mergeUTXOs()</text>
+  <text x="612.5" y="310" style="fill: #33322E;font-weight:normal;">swap()</text>
+  <rect x="448.5" y="382.5" height="31" width="102" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="499.5" y="404" style="fill: #33322E;text-anchor: middle;">TxBuilder</text>
+  <text x="246.5" y="288" style="fill: #33322E;font-weight:normal;">deposit/withdraw</text>
+  <rect x="148.5" y="57.5" height="31" width="216" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="256.5" y="79" style="fill: #33322E;text-anchor: middle;">IUserInteractable.sol</text>
+  <rect x="404.5" y="57.5" height="31" width="225" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="517" y="79" style="fill: #33322E;text-anchor: middle;">Coordinator&apos;s User API</text>
+</svg>

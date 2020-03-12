@@ -1,0 +1,127 @@
+<svg version="1.1" baseProfile="full" width="758" height="751" viewbox="0 0 758 751" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" style="font-weight:bold; font-size:12pt; font-family:'Calibri', Helvetica, sans-serif;;stroke-width:3;stroke-linejoin:round;stroke-linecap:round">
+  <title >nomnoml</title>
+  <desc >#.right: direction=right bold
+
+[Coordinator |
+[ICoordinatable.sol] &lt;-&gt; [Full node]
+[Full node |
+[Watchdog]
+[Tx Pool]
+[Tx Pool] &lt;- [User API]
+[Miner]
+[&lt;database&gt; Database |
+[Blockchain]
+[Headers]
+[Bodies]
+[Merkle Trees]
+]
+[Miner] &lt;- [Tx Pool]
+[Miner] &lt;-&gt; [Database]
+[Synchronizer] &lt;-&gt; [Database]
+[Web3] &lt;- [Miner]
+[Web3] -&gt; [Synchronizer]
+[Watchdog] &lt;- [Synchronizer]
+[Web3] &lt;- [Watchdog]
+[Watchdog |
+challenge()
+massExit()
+finalize()
+]
+[Miner |
+propose()
+]
+]
+[User API |
+sendTx()
+syncNode()
+]
+[Admin API |
+register()
+deregister()
+start() / stop()
+configure() |
+getStatus()
+]
+[Full node] - [User API]
+[Full node] - [Admin API]
+]
+</desc>
+  <rect x="13.5" y="13.5" height="725" width="732" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="379.5" y="35" style="fill: #33322E;text-anchor: middle;">Coordinator</text>
+  <path d="M13.5 44.5 L745.5 44.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M379.5 88.5 L379.5 108.5 L379.5 128.5 L379.5 128.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M374.2 115.2 L379.5 121.8 L384.8 115.2 L379.5 128.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M384.8 101.8 L379.5 95.2 L374.2 101.8 L379.5 88.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M297.6 547.5 L289.8 567.5 L289.8 618 L289.8 618 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M461.4 547.5 L469.3 567.5 L469.3 587.5 L469.3 587.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="385.5" y="587.5" height="138" width="168" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="469.5" y="609" style="fill: #33322E;text-anchor: middle;">Admin API</text>
+  <path d="M385.5 618.5 L553.5 618.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="393.5" y="640" style="fill: #33322E;font-weight:normal;">register()</text>
+  <text x="393.5" y="655" style="fill: #33322E;font-weight:normal;">deregister()</text>
+  <text x="393.5" y="670" style="fill: #33322E;font-weight:normal;">start() / stop()</text>
+  <text x="393.5" y="685" style="fill: #33322E;font-weight:normal;">configure()</text>
+  <path d="M385.5 694.5 L553.5 694.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="393.5" y="716" style="fill: #33322E;font-weight:normal;">getStatus()</text>
+  <rect x="26.5" y="128.5" height="419" width="706" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="379.5" y="150" style="fill: #33322E;text-anchor: middle;">Full node</text>
+  <path d="M26.5 159.5 L732.5 159.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M85.5 406.5 L85.5 426.5 L85.5 475 L85.5 475 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M90.8 419.8 L85.5 413.2 L80.2 419.8 L85.5 406.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M107.1 320.5 L85.5 355.5 L85.5 375.5 L85.5 375.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M104.6 334.6 L103.6 326.2 L95.6 329 L107.1 320.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M177.3 308.2 L306.3 355.5 L306.3 391 L306.3 391 L306.3 426.5 L306.3 426.5 L349.8 446.5 L349.8 446.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M335.4 445.8 L343.7 443.7 L339.9 436.1 L349.8 446.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M191.6 307.8 L183.5 310.5 L187.9 317.8 L177.3 308.2 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M498 406.5 L498 426.5 L481.6 446.5 L481.6 446.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M485.9 432.8 L485.8 441.3 L494.2 439.6 L481.6 446.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M503.3 419.8 L498 413.2 L492.7 419.8 L498 406.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M322.3 192.6 L126.3 223.5 L126.3 258.5 L126.3 258.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M309.9 200 L315.7 193.7 L308.2 189.4 L322.3 192.6 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M374.7 203.5 L404.3 223.5 L404.3 289.5 L404.3 289.5 L404.3 355.5 L404.3 355.5 L457.1 375.5 L457.1 375.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M442.7 375.8 L450.8 373.1 L446.5 365.8 L457.1 375.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M548.3 335.5 L548.3 355.5 L519.9 375.5 L519.9 375.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M553.6 348.8 L548.3 342.2 L542.9 348.8 L548.3 335.5 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <path d="M381.3 193.3 L548.3 223.5 L548.3 243.5 L548.3 243.5 " style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M395.3 190.5 L387.8 194.5 L393.4 200.9 L381.3 193.3 Z" style="stroke:#33322E;fill:#33322E;stroke-dasharray:none;"></path>
+  <rect x="171.5" y="446.5" height="88" width="548" style="stroke:none; fill:#eee8d5;"></rect>
+  <path d="M171.5 442.5 L171.5 530.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <path d="M719.5 442.5 L719.5 530.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <ellipse cx="445.5" cy="442.5" rx="274" ry="6" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></ellipse>
+  <path d="M171.5 530.5A274 6 0 1 0 719.5 530.5" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></path>
+  <text x="445.5" y="468" style="fill: #33322E;text-anchor: middle;">Database</text>
+  <path d="M171.5 477.5 L719.5 477.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <rect x="184.5" y="490.5" height="31" width="111" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="240" y="512" style="fill: #33322E;text-anchor: middle;">Blockchain</text>
+  <rect x="335.5" y="490.5" height="31" width="83" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="377" y="512" style="fill: #33322E;text-anchor: middle;">Headers</text>
+  <rect x="458.5" y="490.5" height="31" width="73" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="495" y="512" style="fill: #33322E;text-anchor: middle;">Bodies</text>
+  <rect x="571.5" y="490.5" height="31" width="135" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="639" y="512" style="fill: #33322E;text-anchor: middle;">Merkle Trees</text>
+  <rect x="487.5" y="243.5" height="92" width="121" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="548" y="265" style="fill: #33322E;text-anchor: middle;">Watchdog</text>
+  <path d="M487.5 274.5 L608.5 274.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="495.5" y="296" style="fill: #33322E;font-weight:normal;">challenge()</text>
+  <text x="495.5" y="311" style="fill: #33322E;font-weight:normal;">massExit()</text>
+  <text x="495.5" y="326" style="fill: #33322E;font-weight:normal;">finalize()</text>
+  <rect x="75.5" y="258.5" height="62" width="102" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="126.5" y="280" style="fill: #33322E;text-anchor: middle;">Miner</text>
+  <path d="M75.5 289.5 L177.5 289.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="83.5" y="311" style="fill: #33322E;font-weight:normal;">propose()</text>
+  <rect x="44.5" y="375.5" height="31" width="83" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="86" y="397" style="fill: #33322E;text-anchor: middle;">Tx Pool</text>
+  <rect x="39.5" y="475.5" height="31" width="92" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="85.5" y="497" style="fill: #33322E;text-anchor: middle;">User API</text>
+  <rect x="433.5" y="375.5" height="31" width="130" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="498.5" y="397" style="fill: #33322E;text-anchor: middle;">Synchronizer</text>
+  <rect x="322.5" y="172.5" height="31" width="59" style="stroke:#33322E;fill:#eee8d5;stroke-dasharray:none;"></rect>
+  <text x="352" y="194" style="fill: #33322E;text-anchor: middle;">Web3</text>
+  <rect x="234.5" y="618.5" height="77" width="111" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="290" y="640" style="fill: #33322E;text-anchor: middle;">User API</text>
+  <path d="M234.5 649.5 L345.5 649.5" style="stroke:#33322E;fill:none;stroke-dasharray:none;"></path>
+  <text x="242.5" y="671" style="fill: #33322E;font-weight:normal;">sendTx()</text>
+  <text x="242.5" y="686" style="fill: #33322E;font-weight:normal;">syncNode()</text>
+  <rect x="286.5" y="57.5" height="31" width="187" style="stroke:#33322E;fill:#fdf6e3;stroke-dasharray:none;"></rect>
+  <text x="380" y="79" style="fill: #33322E;text-anchor: middle;">ICoordinatable.sol</text>
+</svg>
